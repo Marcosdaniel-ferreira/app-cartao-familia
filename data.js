@@ -654,7 +654,7 @@ const AVISOS = [
     titulo: "Novos parceiros locais disponíveis",
     data: "Novembro 2026",
     texto:
-      "Agora você conta com descontos na Academia Lilian Maraca, Laboratório Biocenter, SPA Lilis e Farmácia Nova Granada.",
+      "Agora você conta com descontos na Academia Lilian Mara, Laboratório Biocenter, SPA Lilis e Farmácia Nova Granada.",
   },
   {
     titulo: "Como ativar seu desconto na recepção",
