@@ -218,8 +218,8 @@ const SERVICOS = [
     especialidade: "Ortopedista",
     parceiro: "Clínica Nossa Família",
     local: "Rua Cap. Francisco Lima, 451 — Centro, Nepomuceno - MG",
-    precoParticular: 400.0,
-    precoCartao: 350.0,
+    precoParticular: 300.0,
+    precoCartao: 200.0,
     descricao: "Atendimento ortopédico com Gabriel Prosperi Ferreira.",
     preparo:
       "levar exames se possuir e apresentar documento com foto e guia ocupacional.",
