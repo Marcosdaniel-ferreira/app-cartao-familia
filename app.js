@@ -381,7 +381,7 @@ function renderizarDetalhes(item) {
                 ? `Olá! Sou cliente do Cartão Nossa Família e gostaria de informações sobre o benefício em: ${item.nome} (${item.resumoDesconto}).`
                 : `Olá! Sou cliente do Cartão Nossa Família e gostaria de agendar: ${item.nome} (${formatarMoeda(item.precoCartao)}).`;
               window.open(
-                `https://wa.me/5535999840544?text=${encodeURIComponent(textoZap)}`,
+                `https://wa.me/5535998671677?text=${encodeURIComponent(textoZap)}`,
                 "_blank",
               );
               fecharSheet();
