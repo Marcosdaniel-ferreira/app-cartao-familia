@@ -214,13 +214,13 @@ const SERVICOS = [
   {
     id: "cons-14",
     categoria: "consultas",
-    nome: "Matheus — Urologista (Ocupacional)",
-    especialidade: "Urologia Ocupacional",
+    nome: "Gabriel Prosperi Ferreira",
+    especialidade: "Ortopedista",
     parceiro: "Clínica Nossa Família",
     local: "Rua Cap. Francisco Lima, 451 — Centro, Nepomuceno - MG",
     precoParticular: 400.0,
     precoCartao: 350.0,
-    descricao: "Atendimento urológico ocupacional com Matheus.",
+    descricao: "Atendimento ortopédico com Gabriel Prosperi Ferreira.",
     preparo:
       "levar exames se possuir e apresentar documento com foto e guia ocupacional.",
   },
