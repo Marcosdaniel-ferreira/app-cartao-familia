@@ -572,6 +572,7 @@ const SERVICOS = [
     especialidade: "Academia (Sem fidelidade)",
     parceiro: "Academia Lilian Mara",
     local: "Nepomuceno - MG",
+    whatsapp: "5535999999999",
     precoParticular: 120.0,
     precoCartao: 85.0,
     descricao:
@@ -601,6 +602,7 @@ const SERVICOS = [
     especialidade: "Estética e Bem-Estar",
     parceiro: "SPA Lilis",
     local: "Nepomuceno - MG",
+    whatsapp: "5535999999999",
     precoParticular: null,
     precoCartao: null,
     resumoDesconto: "5% a 10% OFF",
@@ -616,6 +618,7 @@ const SERVICOS = [
     especialidade: "Medicamentos, Manipulados e Perfumaria",
     parceiro: "Farmácia Nova Granada",
     local: "Nepomuceno - MG",
+    whatsapp: "5535999999999",
     precoParticular: null,
     precoCartao: null,
     resumoDesconto: "Até 40% OFF",
