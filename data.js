@@ -576,7 +576,7 @@ const SERVICOS = [
     precoParticular: 120.0,
     precoCartao: 84.0,
     descricao:
-      "📌Plano Semestral: R$ 83,33/mês (Total: R$ 500,00) Bonus de R$ 120,00> Matricula + Avaliação GRÁTIS! | 📌Plano Mensal: R$ 100,00/mês",
+      "📌Plano Semestral: R$ 83,33/mês (Total: R$ 500,00) 🎁 Bônus de R$ 120,00> Matricula + Avaliação GRÁTIS! <br> 📌Plano Mensal: R$ 100,00/mês",
     preparo:
       "Apresente seu Cartão Nossa Família ativo na recepção da academia.",
   },
@@ -623,7 +623,7 @@ const SERVICOS = [
     precoCartao: null,
     resumoDesconto: "Até 40% OFF",
     descricao:
-      "Mais de 40 anos de tradição. Descontos: 5% a 15% em éticos e perfumaria | 10% a 40% em medicamentos genéricos | até 20% em manipulados.",
+      "Mais de 40 anos de tradição. <br> 📌Descontos: 5% a 15% em éticos e perfumaria <br> 📌10% a 40% em medicamentos genéricos <br> 📌até 20% em manipulados.",
     preparo: "Apresente seu Cartão Nossa Família ativo no caixa.",
   },
 ];
