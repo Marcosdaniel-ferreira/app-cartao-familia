@@ -576,7 +576,7 @@ const SERVICOS = [
     precoParticular: 120.0,
     precoCartao: 84.0,
     descricao:
-      "📌Plano Semestral: R$ 83,33/mês (Total: R$ 500,00) 🎁 Bônus de R$ 120,00> Matricula + Avaliação GRÁTIS! <br> 📌Plano Mensal: R$ 100,00/mês",
+      "📌Plano Semestral: R$ 83,33/mês (Total: R$ 500,00) 🎁 Bônus de R$ 120,00 na Matricula + Avaliação GRÁTIS! <br> 📌Plano Mensal: R$ 100,00/mês",
     preparo:
       "Apresente seu Cartão Nossa Família ativo na recepção da academia.",
   },
