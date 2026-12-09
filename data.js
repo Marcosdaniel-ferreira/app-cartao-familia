@@ -319,7 +319,7 @@ const SERVICOS = [
   },
 
   // ==================== PROCEDIMENTOS E CIRURGIAS 2026 ====================
-  {
+  /* {
     id: "proc-01",
     categoria: "procedimentos",
     nome: "Vesícula (Colecistectomia por Vídeo)",
@@ -563,7 +563,7 @@ const SERVICOS = [
       "Endoscopia e anestesista inclusos. Materiais inclusos: 3 clipes, 1 alça, 1 injetor e cromoscopia.",
     preparo: "Preparo intestinal prévio e presença de acompanhante.",
   },
-
+ */
   // ==================== PARCEIROS LOCAIS ====================
   {
     id: "parc-01",
